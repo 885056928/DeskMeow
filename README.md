@@ -1,6 +1,10 @@
 <p align="center"><img src="Assets/DeskMeow.png" width="116" alt="橘猫趴在窗口上沿"></p>
 <h1 align="center">桌喵 DeskMeow</h1>
 <p align="center">让桌面，多一点陪伴。</p>
+<p align="center">
+  <a href="https://github.com/885056928/DeskMeow/releases/latest/download/DeskMeow-Windows.zip"><strong>下载桌喵 · Windows x64（ZIP）</strong></a>
+  · <a href="https://github.com/885056928/DeskMeow/releases/latest">版本说明与 SHA-256 校验值</a>
+</p>
 
 桌喵是一款面向 Windows 的 3D 桌面宠物。第一位角色枫（Maple）会沿着任务栏散步，也会坐在窗口上摆腿。拖动窗口，她会跟着移动。把窗口最小化，她会跳回任务栏。角色周围的透明区域可以正常点击。
 
@@ -10,7 +14,11 @@
 
 ## 开始使用
 
-如果已有 Windows 运行包，请完整解压，保留程序旁的 `DeskMeow_Data` 文件夹和 DLL，双击 `Windows\DeskMeow.exe`。从 GitHub 下载的源码需要先[构建 Windows 程序](#构建-windows-程序)。
+1. [下载 Windows x64 运行包](https://github.com/885056928/DeskMeow/releases/latest/download/DeskMeow-Windows.zip)，无需安装 Unity 或 Blender。
+2. 完整解压 `DeskMeow-Windows.zip`，打开 `DeskMeow\Windows` 文件夹。
+3. 双击 `DeskMeow.exe`，保留同目录的 `DeskMeow_Data` 文件夹和 DLL。
+
+GitHub 的 **Code → Download ZIP** 和 **Source code** 提供源码。使用源码时，请先[构建 Windows 程序](#构建-windows-程序)。
 
 第一次见面，可以先单击枫向她打招呼，再拖住她，把鼠标移到普通窗口的上边缘松开。尽量在窗口上方留出约 250 像素，方便她坐下。
 
